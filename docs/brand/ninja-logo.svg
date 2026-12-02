@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="washiCard" x1="64" y1="4" x2="64" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDFBF7"/>
+      <stop offset="100%" stop-color="#F2EDE2"/>
+    </linearGradient>
+    <linearGradient id="washiSheen" x1="64" y1="6" x2="64" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#washiCard)" stroke="#D9D2C5" stroke-width="2.5"/>
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="url(#washiSheen)"/>
+  <g transform="translate(14 14)">
+    <path fill="#171614" fill-rule="evenodd" d="M63.02,38.20L44.79,55.29L47.72,45.03L37.47,25.34L40.88,35.10L20.70,25.50L10.12,50.73L15.16,40.97L15.65,41.78L17.77,41.13L23.79,43.57L24.12,44.06L23.95,47.48L24.93,47.15L35.35,50.24L45.77,45.20L42.19,58.06L27.53,71.73L17.44,81.34L9.63,68.80L16.14,64.57L22.81,69.62L8.00,52.85L15.49,23.38L34.70,10.36L62.53,18.01L62.70,18.34L58.14,22.90L50.00,19.15L49.84,19.48L57.00,24.69Z M40.23,36.73L16.14,39.50L21.84,28.43Z M42.02,39.66L35.51,41.78L37.95,42.92L35.19,45.36L29.33,44.87L27.53,43.57L27.70,43.24L36.49,39.17Z M23.79,64.90L18.58,51.38L18.74,50.90L22.00,48.94L23.14,45.69L19.72,46.01L18.26,44.71L17.93,44.06L18.91,43.24L15.81,42.27L16.95,45.52L16.63,51.87Z M61.23,59.85L50.81,69.45L65.47,59.85L74.26,64.57L53.09,83.62L31.77,83.62L66.93,46.99L68.23,49.10L68.23,49.92L63.35,58.06Z"/>
+    <path fill="#C8372D" fill-rule="evenodd" d="M11.91,89.64L11.91,88.99L20.70,80.52L88.91,15.90L91.35,13.29L92.00,13.29L89.72,21.27L88.91,22.24L23.79,89.31Z"/>
+  </g>
+</svg>

@@ -1,0 +1,311 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-02",
+  "tiers": {
+    "LOW": [
+      {
+        "provider": "GROQ",
+        "modelId": "llama-3.1-8b-instant",
+        "displayName": "Llama 3.1 8B Instant",
+        "thinkingEffort": "NONE",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "GEMINI",
+        "modelId": "gemini-3.5-flash-lite",
+        "displayName": "Gemini 3.5 Flash-Lite",
+        "thinkingEffort": "NONE",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "GEMINI",
+        "modelId": "gemini-3.6-flash",
+        "displayName": "Gemini 3.6 Flash",
+        "thinkingEffort": "NONE",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "GROQ",
+        "modelId": "openai/gpt-oss-20b",
+        "displayName": "GPT-OSS 20B",
+        "thinkingEffort": "NONE",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "OPENROUTER",
+        "modelId": "openrouter/free",
+        "displayName": "OpenRouter Free Auto",
+        "thinkingEffort": "NONE",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "OPENROUTER",
+        "modelId": "google/gemma-4-26b-a4b-it:free",
+        "displayName": "Gemma 4 26B A4B (Free)",
+        "thinkingEffort": "NONE",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "NVIDIA_NIM",
+        "modelId": "nvidia/nemotron-3.5-bolt-e4b",
+        "displayName": "Nemotron 3.5 Bolt E4B",
+        "thinkingEffort": "NONE",
+        "enabled": true,
+        "status": "active"
+      }
+    ],
+    "MID": [
+      {
+        "provider": "GEMINI",
+        "modelId": "gemini-3.8-flash",
+        "displayName": "Gemini 3.8 Flash",
+        "thinkingEffort": "LOW",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "GEMINI",
+        "modelId": "gemini-3.6-flash",
+        "displayName": "Gemini 3.6 Flash",
+        "thinkingEffort": "LOW",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "GEMINI",
+        "modelId": "gemini-4-hydrogen",
+        "displayName": "Gemini 4 Hydrogen",
+        "thinkingEffort": "LOW",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "GROQ",
+        "modelId": "llama-3.3-70b-versatile",
+        "displayName": "Llama 3.3 70B Versatile",
+        "thinkingEffort": "LOW",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "GROQ",
+        "modelId": "openai/gpt-oss-120b",
+        "displayName": "GPT-OSS 120B",
+        "thinkingEffort": "LOW",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "OPENROUTER",
+        "modelId": "openrouter/free",
+        "displayName": "OpenRouter Free Auto",
+        "thinkingEffort": "LOW",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "OPENROUTER",
+        "modelId": "nvidia/nemotron-3.5-lightning:free",
+        "displayName": "Nemotron 3.5 Lightning (Free)",
+        "thinkingEffort": "LOW",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "NVIDIA_NIM",
+        "modelId": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "displayName": "Nemotron 3.5 Lightning 30B",
+        "thinkingEffort": "LOW",
+        "enabled": true,
+        "status": "active"
+      }
+    ],
+    "HIGH": [
+      {
+        "provider": "GEMINI",
+        "modelId": "gemini-4-hydrogen",
+        "displayName": "Gemini 4 Hydrogen",
+        "thinkingEffort": "HIGH",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "GEMINI",
+        "modelId": "gemini-3.8-flash",
+        "displayName": "Gemini 3.8 Flash",
+        "thinkingEffort": "HIGH",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "OPENROUTER",
+        "modelId": "openrouter/free",
+        "displayName": "OpenRouter Free Auto",
+        "thinkingEffort": "HIGH",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "OPENROUTER",
+        "modelId": "nvidia/nemotron-3.5-super-vl:free",
+        "displayName": "Nemotron 3.5 Super VL (Free)",
+        "thinkingEffort": "HIGH",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "GROQ",
+        "modelId": "openai/gpt-oss-120b",
+        "displayName": "GPT-OSS 120B",
+        "thinkingEffort": "HIGH",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "GROQ",
+        "modelId": "qwen/qwen3.8-27b",
+        "displayName": "Qwen 3.8 27B",
+        "thinkingEffort": "HIGH",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "NVIDIA_NIM",
+        "modelId": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+        "displayName": "Nemotron 3.5 Super VL 120B",
+        "thinkingEffort": "HIGH",
+        "enabled": true,
+        "status": "active"
+      }
+    ],
+    "ULTRACODE": [
+      {
+        "provider": "GEMINI",
+        "modelId": "gemini-4-hydrogen",
+        "displayName": "Gemini 4 Hydrogen",
+        "thinkingEffort": "MAX",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "GEMINI",
+        "modelId": "gemini-3.8-flash",
+        "displayName": "Gemini 3.8 Flash",
+        "thinkingEffort": "HIGH",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "OPENROUTER",
+        "modelId": "openrouter/free",
+        "displayName": "OpenRouter Free Auto",
+        "thinkingEffort": "MAX",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "OPENROUTER",
+        "modelId": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "displayName": "Nemotron 3 Ultra 550B (Free)",
+        "thinkingEffort": "MAX",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "GROQ",
+        "modelId": "openai/gpt-oss-120b",
+        "displayName": "GPT-OSS 120B",
+        "thinkingEffort": "MAX",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "GROQ",
+        "modelId": "llama-3.3-70b-versatile",
+        "displayName": "Llama 3.3 70B Versatile",
+        "thinkingEffort": "MAX",
+        "enabled": true,
+        "status": "active"
+      },
+      {
+        "provider": "NVIDIA_NIM",
+        "modelId": "nvidia/nemotron-3-ultra-550b-a55b",
+        "displayName": "Nemotron 3 Ultra 550B",
+        "thinkingEffort": "MAX",
+        "enabled": true,
+        "status": "active"
+      }
+    ]
+  },
+  "heldBack": [
+    {
+      "provider": "GEMINI",
+      "modelId": "gemini-2.5-flash",
+      "displayName": "Gemini 2.5 Flash",
+      "reason": "Shut down Dec 1, 2026 in Gemini API",
+      "replacementModelId": "gemini-3.8-flash"
+    },
+    {
+      "provider": "GEMINI",
+      "modelId": "gemini-2.5-flash-lite",
+      "displayName": "Gemini 2.5 Flash-Lite",
+      "reason": "Restricted to accounts with prior Gemini 2.5 usage",
+      "replacementModelId": "gemini-3.5-flash-lite"
+    },
+    {
+      "provider": "GEMINI",
+      "modelId": "gemini-2.5-pro",
+      "displayName": "Gemini 2.5 Pro",
+      "reason": "Shut down Dec 1, 2026 in Gemini API",
+      "replacementModelId": "gemini-4-hydrogen"
+    },
+    {
+      "provider": "GEMINI",
+      "modelId": "gemini-4-carbon",
+      "displayName": "Gemini 4 Carbon",
+      "reason": "Paid tier only (not available on free AI Studio keys)",
+      "replacementModelId": "gemini-4-hydrogen"
+    },
+    {
+      "provider": "GEMINI",
+      "modelId": "gemini-4-neon",
+      "displayName": "Gemini 4 Neon",
+      "reason": "Paid tier only (not available on free AI Studio keys)",
+      "replacementModelId": "gemini-4-hydrogen"
+    },
+    {
+      "provider": "GEMINI",
+      "modelId": "gemini-4-argon",
+      "displayName": "Gemini 4 Argon",
+      "reason": "Paid tier only (not available on free AI Studio keys)",
+      "replacementModelId": "gemini-3.8-flash"
+    },
+    {
+      "provider": "GEMINI",
+      "modelId": "gemini-3.1-pro-preview",
+      "displayName": "Gemini 3.1 Pro Preview",
+      "reason": "Paid tier only (not available on free AI Studio keys)",
+      "replacementModelId": "gemini-3.8-flash"
+    },
+    {
+      "provider": "GROQ",
+      "modelId": "qwen-qwq-32b",
+      "displayName": "Qwen QwQ 32B",
+      "reason": "Decommissioned on GroqCloud",
+      "replacementModelId": "openai/gpt-oss-120b"
+    },
+    {
+      "provider": "NVIDIA_NIM",
+      "modelId": "nvidia/llama-3.1-nemotron-70b-instruct",
+      "displayName": "Llama 3.1 Nemotron 70B",
+      "reason": "Replaced by Nemotron 3 / 3.5 series on build.nvidia.com",
+      "replacementModelId": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+    }
+  ]
+}
